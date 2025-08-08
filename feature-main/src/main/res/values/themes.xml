@@ -1,0 +1,53 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.ApplicationsForCourses" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorSecondaryVariant">@color/teal_700</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        <!-- Customize your theme here. -->
+    </style>
+
+    <style name="Theme.App.BottomNav" parent="Widget.Material3.BottomNavigationView">
+        <!-- Цвет иконки и текста по умолчанию -->
+        <item name="itemIconTint">@color/bottom_nav_item_tint</item>
+        <item name="itemTextColor">@color/bottom_nav_item_tint</item>
+
+        <!-- Цвет фона -->
+        <item name="itemBackground">@color/dark_gray</item>
+
+        <!-- Размер текста -->
+        <item name="itemTextAppearanceActive">@style/TextAppearance.BottomNav.Active</item>
+        <item name="itemTextAppearanceInactive">@style/TextAppearance.BottomNav.Inactive</item>
+
+        <item name="itemActiveIndicatorStyle">@style/ActiveIndicator</item>
+    </style>
+
+    <style name="ActiveIndicator">
+        <item name="android:color">@color/light_gray</item>
+        <item name="android:width">64dp</item>
+        <item name="android:height">32dp</item>
+        <item name="shapeAppearance">@style/ShapeAppearanceBottomNav</item>
+    </style>
+
+    <style name="ShapeAppearanceBottomNav" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <style name="TextAppearance.BottomNav.Active" parent="TextAppearance.AppCompat.Small">
+        <item name="android:textColor">@color/green</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <style name="TextAppearance.BottomNav.Inactive" parent="TextAppearance.AppCompat.Small">
+        <item name="android:textColor">@color/white_spesh</item>
+        <item name="android:textSize">11sp</item>
+    </style>
+</resources>
